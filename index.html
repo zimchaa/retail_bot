@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=1024">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>RetailBot AI — Hackathon Pitch</title>
+    <meta name="description" content="AI-Powered Retail Robot Assistant — Hackathon Pitch Deck">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/presentation.css">
+</head>
+<body class="impress-not-supported">
+
+<div class="fallback-message">
+    <p>Your browser <strong>doesn't support the features required</strong> by this presentation.</p>
+    <p>Please use the latest <strong>Chrome</strong>, <strong>Safari</strong>, or <strong>Firefox</strong> browser.</p>
+</div>
+
+<div id="impress" data-transition-duration="1200" data-width="1920" data-height="1080">
+
+    <!-- ===== SLIDE 1: TITLE ===== -->
+    <div id="title" class="step slide slide-title" data-x="0" data-y="0" data-scale="1">
+        <div class="slide-content centered">
+            <div class="robot-icon-large">
+                <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="25" y="35" width="70" height="55" rx="12" fill="#2E5EFF"/>
+                    <rect x="35" y="10" width="50" height="30" rx="10" fill="#00D9B1"/>
+                    <circle cx="48" cy="25" r="5" fill="white"/>
+                    <circle cx="72" cy="25" r="5" fill="white"/>
+                    <rect x="52" y="32" width="16" height="4" rx="2" fill="white"/>
+                    <rect x="15" y="50" width="12" height="25" rx="6" fill="#2E5EFF"/>
+                    <rect x="93" y="50" width="12" height="25" rx="6" fill="#2E5EFF"/>
+                    <rect x="40" y="90" width="15" height="20" rx="5" fill="#1A1A2E"/>
+                    <rect x="65" y="90" width="15" height="20" rx="5" fill="#1A1A2E"/>
+                    <circle cx="60" cy="62" r="8" fill="#FF6B35"/>
+                </svg>
+            </div>
+            <h1 class="title-main">Retail<span class="highlight-blue">Bot</span> <span class="highlight-teal">AI</span></h1>
+            <p class="subtitle">Your In-Store AI Assistant That Knows When to Call a Human</p>
+            <div class="title-tagline">
+                <span class="tag">Hackathon 2026</span>
+                <span class="tag-separator">|</span>
+                <span class="tag">AI + Robotics + Retail</span>
+            </div>
+            <div class="nav-hint">Press <kbd>Space</kbd> or <kbd>&rarr;</kbd> to begin</div>
+        </div>
+    </div>
+
+    <!-- ===== SLIDE 2: THE PROBLEM ===== -->
+    <div id="problem" class="step slide slide-problem" data-x="2200" data-y="0" data-rotate-y="15">
+        <div class="slide-content">
+            <div class="section-label">The Problem</div>
+            <h2>Retail Has a <span class="highlight-orange">Staffing Crisis</span></h2>
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <div class="stat-number">73%</div>
+                    <div class="stat-desc">of customers leave without buying when they can't find help</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4.1M</div>
+                    <div class="stat-desc">unfilled retail positions across the US in peak season</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">62%</div>
+                    <div class="stat-desc">of shoppers prefer self-service for simple questions</div>
+                </div>
+            </div>
+            <div class="problem-summary">
+                <p>Customers need help <strong>now</strong> — but staff are stretched thin, unavailable, or handling other tasks.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SLIDE 3: THE VISION ===== -->
+    <div id="vision" class="step slide slide-vision" data-x="4400" data-y="300" data-z="-500" data-rotate-y="-10" data-rotate-x="5">
+        <div class="slide-content">
+            <div class="section-label">Our Vision</div>
+            <h2>Meet <span class="highlight-blue">RetailBot</span></h2>
+            <div class="vision-layout">
+                <div class="robot-mockup">
+                    <div class="robot-body">
+                        <div class="robot-screen">
+                            <div class="screen-header">
+                                <div class="status-dot green"></div>
+                                <span>RetailBot Active</span>
+                            </div>
+                            <div class="screen-face">
+                                <div class="eye left"></div>
+                                <div class="eye right"></div>
+                                <div class="mouth"></div>
+                            </div>
+                            <div class="screen-message">Hi! How can I help you today?</div>
+                        </div>
+                        <div class="robot-neck"></div>
+                        <div class="robot-base">
+                            <div class="base-light"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="vision-points">
+                    <div class="vision-point">
+                        <div class="point-icon blue">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+                        </div>
+                        <div class="point-text">
+                            <strong>Voice-First AI</strong>
+                            <span>Natural conversation powered by LLM</span>
+                        </div>
+                    </div>
+                    <div class="vision-point">
+                        <div class="point-icon teal">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                        </div>
+                        <div class="point-text">
+                            <strong>Friendly Interface</strong>
+                            <span>Animated face with emotional expressions</span>
+                        </div>
+                    </div>
+                    <div class="vision-point">
+                        <div class="point-icon orange">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <div class="point-text">
+                            <strong>Human Escalation</strong>
+                            <span>Seamless handoff to staff when needed</span>
+                        </div>
+                    </div>
+                    <div class="vision-point">
+                        <div class="point-icon navy">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        </div>
+                        <div class="point-text">
+                            <strong>Multi-Language</strong>
+                            <span>Real-time AI translation for all customers</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SLIDE 4: HOW IT WORKS ===== -->
+    <div id="how-it-works" class="step slide slide-how" data-x="6600" data-y="800" data-z="-1000" data-rotate="5">
+        <div class="slide-content">
+            <div class="section-label">How It Works</div>
+            <h2>The Customer <span class="highlight-teal">Journey</span></h2>
+            <div class="flow-diagram">
+                <div class="flow-step">
+                    <div class="flow-number">1</div>
+                    <div class="flow-icon-wrapper">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#2E5EFF" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <div class="flow-label">Customer Approaches</div>
+                    <div class="flow-desc">Robot detects presence and greets with a friendly face</div>
+                </div>
+                <div class="flow-arrow">&rarr;</div>
+                <div class="flow-step">
+                    <div class="flow-number">2</div>
+                    <div class="flow-icon-wrapper">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#00D9B1" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <div class="flow-label">AI Conversation</div>
+                    <div class="flow-desc">Voice or text — product info, directions, recommendations</div>
+                </div>
+                <div class="flow-arrow">&rarr;</div>
+                <div class="flow-step">
+                    <div class="flow-number">3</div>
+                    <div class="flow-icon-wrapper">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="1.5"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4"/></svg>
+                    </div>
+                    <div class="flow-label">Smart Routing</div>
+                    <div class="flow-desc">AI resolves or escalates to the right human</div>
+                </div>
+                <div class="flow-arrow">&rarr;</div>
+                <div class="flow-step">
+                    <div class="flow-number">4</div>
+                    <div class="flow-icon-wrapper">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1A1A2E" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </div>
+                    <div class="flow-label">Resolution</div>
+                    <div class="flow-desc">Customer helped — data logged for continuous improvement</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SLIDE 5: AI BRAIN ===== -->
+    <div id="ai-brain" class="step slide slide-ai" data-x="4400" data-y="2200" data-z="-500" data-rotate-y="10" data-rotate-x="-5">
+        <div class="slide-content">
+            <div class="section-label">The AI Engine</div>
+            <h2>Powered by <span class="highlight-blue">Intelligence</span></h2>
+            <div class="ai-architecture">
+                <div class="ai-center">
+                    <div class="ai-core">
+                        <div class="core-pulse"></div>
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5">
+                            <path d="M12 2a4 4 0 0 1 4 4c0 1.95-1.4 3.58-3.25 3.93L12 22"/>
+                            <path d="M12 2a4 4 0 0 0-4 4c0 1.95 1.4 3.58 3.25 3.93"/>
+                            <path d="M9 10h6"/><path d="M8 14h8"/><path d="M9 18h6"/>
+                        </svg>
+                        <span>LLM Core</span>
+                    </div>
+                </div>
+                <div class="ai-modules">
+                    <div class="ai-module">
+                        <div class="module-icon" style="background: #2E5EFF;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                        </div>
+                        <strong>Product Knowledge</strong>
+                        <span>Full catalog with specs, pricing, stock levels, aisle locations</span>
+                    </div>
+                    <div class="ai-module">
+                        <div class="module-icon" style="background: #00D9B1;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        </div>
+                        <strong>Translation Engine</strong>
+                        <span>Real-time multi-language support for voice and text</span>
+                    </div>
+                    <div class="ai-module">
+                        <div class="module-icon" style="background: #FF6B35;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                        </div>
+                        <strong>Order Management</strong>
+                        <span>Check orders, initiate returns, place new orders</span>
+                    </div>
+                    <div class="ai-module">
+                        <div class="module-icon" style="background: #1A1A2E;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6"/><path d="M23 11h-6"/></svg>
+                        </div>
+                        <strong>Escalation Logic</strong>
+                        <span>Knows when AI isn't enough — routes to the right human</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SLIDE 6: HUMAN ESCALATION ===== -->
+    <div id="escalation" class="step slide slide-escalation" data-x="6600" data-y="2200" data-z="-200" data-rotate="-5">
+        <div class="slide-content">
+            <div class="section-label">Human Escalation</div>
+            <h2>AI First, <span class="highlight-orange">Human Always</span></h2>
+            <div class="escalation-layout">
+                <div class="escalation-scenario">
+                    <div class="scenario-header">
+                        <div class="scenario-badge ai">AI Handles</div>
+                    </div>
+                    <ul class="scenario-list">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00D9B1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            "Where are the batteries?"
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00D9B1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            "Is this TV on sale?"
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00D9B1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            "Compare these two laptops"
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00D9B1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            "Track my online order"
+                        </li>
+                    </ul>
+                </div>
+                <div class="escalation-divider">
+                    <div class="divider-line"></div>
+                    <div class="divider-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="2"><polyline points="7 13 12 18 17 13"/><polyline points="7 6 12 11 17 6"/></svg>
+                    </div>
+                    <div class="divider-text">Confidence threshold</div>
+                    <div class="divider-line"></div>
+                </div>
+                <div class="escalation-scenario">
+                    <div class="scenario-header">
+                        <div class="scenario-badge human">Human Escalation</div>
+                    </div>
+                    <ul class="scenario-list">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                            Complex complaints or disputes
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                            Customer explicitly asks for a person
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                            High-value purchase consultations
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                            Technical issues beyond product scope
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="escalation-modes">
+                <div class="mode">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2E5EFF" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                    <span><strong>In-Store Staff</strong> — Robot guides customer to nearest available associate</span>
+                </div>
+                <div class="mode">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00D9B1" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+                    <span><strong>Remote Video</strong> — Telepresence connects to off-site expert instantly</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SLIDE 7: ACCESSIBILITY ===== -->
+    <div id="accessibility" class="step slide slide-access" data-x="2200" data-y="2200" data-z="-800" data-rotate-y="-15" data-rotate-x="5">
+        <div class="slide-content">
+            <div class="section-label">Accessibility</div>
+            <h2>Designed for <span class="highlight-teal">Everyone</span></h2>
+            <div class="access-grid">
+                <div class="access-card">
+                    <div class="access-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#2E5EFF" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    </div>
+                    <h3>Multi-Language Support</h3>
+                    <p>Real-time AI translation in 40+ languages — voice and text. No language barrier left behind.</p>
+                    <div class="access-demo">
+                        <span class="lang-tag">EN</span>
+                        <span class="lang-tag">ES</span>
+                        <span class="lang-tag">ZH</span>
+                        <span class="lang-tag">AR</span>
+                        <span class="lang-tag">FR</span>
+                        <span class="lang-tag">+35</span>
+                    </div>
+                </div>
+                <div class="access-card">
+                    <div class="access-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#00D9B1" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M8 12h.01M12 12h.01M16 12h.01M6 16h12"/></svg>
+                    </div>
+                    <h3>On-Screen Keyboard</h3>
+                    <p>Full touch-screen keyboard for customers who prefer typing or have hearing impairments.</p>
+                    <div class="keyboard-mockup">
+                        <div class="key">Q</div><div class="key">W</div><div class="key">E</div><div class="key">R</div><div class="key">T</div><div class="key">Y</div>
+                    </div>
+                </div>
+                <div class="access-card">
+                    <div class="access-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="1.5"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+                    </div>
+                    <h3>Voice Interaction</h3>
+                    <p>Natural speech recognition with adjustable speed and volume for comfortable conversation.</p>
+                    <div class="voice-wave">
+                        <div class="wave-bar" style="height: 12px;"></div>
+                        <div class="wave-bar" style="height: 24px;"></div>
+                        <div class="wave-bar" style="height: 36px;"></div>
+                        <div class="wave-bar" style="height: 28px;"></div>
+                        <div class="wave-bar" style="height: 40px;"></div>
+                        <div class="wave-bar" style="height: 20px;"></div>
+                        <div class="wave-bar" style="height: 32px;"></div>
+                    </div>
+                </div>
+                <div class="access-card">
+                    <div class="access-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#1A1A2E" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    </div>
+                    <h3>Adjustable Display</h3>
+                    <p>High-contrast mode, large text options, and adjustable screen height for wheelchair users.</p>
+                    <div class="contrast-demo">
+                        <div class="contrast-light">Aa</div>
+                        <div class="contrast-dark">Aa</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SLIDE 8: TECH STACK ===== -->
+    <div id="tech" class="step slide slide-tech" data-x="0" data-y="2200" data-z="-400" data-rotate="0">
+        <div class="slide-content">
+            <div class="section-label">Technology</div>
+            <h2>Built With <span class="highlight-blue">Modern Tech</span></h2>
+            <div class="tech-stack-layout">
+                <div class="tech-layer">
+                    <div class="layer-label">Frontend</div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-badge" style="background: #61DAFB;">R</div>
+                            <span>React</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-badge" style="background: #38BDF8;">T</div>
+                            <span>Tailwind</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-badge" style="background: #F7DF1E; color: #333;">JS</div>
+                            <span>WebRTC</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-connector">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#ccc" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+                </div>
+                <div class="tech-layer">
+                    <div class="layer-label">AI / Backend</div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-badge" style="background: #D97757;">C</div>
+                            <span>Claude API</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-badge" style="background: #00D9B1;">W</div>
+                            <span>Whisper STT</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-badge" style="background: #339933;">N</div>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-connector">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#ccc" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+                </div>
+                <div class="tech-layer">
+                    <div class="layer-label">Hardware</div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-badge" style="background: #1A1A2E;">D</div>
+                            <span>Double 3</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-badge" style="background: #FF6B35;">T</div>
+                            <span>Touchscreen</span>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-badge" style="background: #2E5EFF;">S</div>
+                            <span>Speakers/Mic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SLIDE 9: USE CASES ===== -->
+    <div id="use-cases" class="step slide slide-usecases" data-x="0" data-y="4400" data-z="-600" data-rotate-y="10">
+        <div class="slide-content">
+            <div class="section-label">Use Cases</div>
+            <h2>Who <span class="highlight-orange">Benefits</span>?</h2>
+            <div class="usecase-grid">
+                <div class="usecase-card">
+                    <div class="usecase-persona">
+                        <div class="persona-avatar" style="background: #2E5EFF;">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        </div>
+                        <h3>The Quick Shopper</h3>
+                    </div>
+                    <p>"Just tell me where the HDMI cables are — I don't want to wait for someone."</p>
+                    <div class="usecase-tag">Prefers automation</div>
+                </div>
+                <div class="usecase-card">
+                    <div class="usecase-persona">
+                        <div class="persona-avatar" style="background: #00D9B1;">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        </div>
+                        <h3>International Visitor</h3>
+                    </div>
+                    <p>"I only speak Mandarin — can someone help me find a gift for my nephew?"</p>
+                    <div class="usecase-tag">Needs language support</div>
+                </div>
+                <div class="usecase-card">
+                    <div class="usecase-persona">
+                        <div class="persona-avatar" style="background: #FF6B35;">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01"/></svg>
+                        </div>
+                        <h3>Hearing-Impaired Customer</h3>
+                    </div>
+                    <p>"I'd like to type my question and read the answer on screen, please."</p>
+                    <div class="usecase-tag">Needs accessibility</div>
+                </div>
+                <div class="usecase-card">
+                    <div class="usecase-persona">
+                        <div class="persona-avatar" style="background: #1A1A2E;">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3>The Research Buyer</h3>
+                    </div>
+                    <p>"Compare these three washing machines — I want specs, reviews, and prices."</p>
+                    <div class="usecase-tag">Needs deep info</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SLIDE 10: BUSINESS VALUE ===== -->
+    <div id="value" class="step slide slide-value" data-x="2200" data-y="4400" data-z="-300" data-rotate-y="-10" data-rotate-x="-5">
+        <div class="slide-content">
+            <div class="section-label">Business Value</div>
+            <h2>The <span class="highlight-teal">ROI</span> Story</h2>
+            <div class="value-metrics">
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#2E5EFF" stroke-width="1.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <div class="metric-value">35%</div>
+                    <div class="metric-label">Reduction in missed sales from unanswered customer questions</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#00D9B1" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <div class="metric-value">24/7</div>
+                    <div class="metric-label">Always-on customer support, even during off-peak staff hours</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#FF6B35" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <div class="metric-value">3x</div>
+                    <div class="metric-label">Staff efficiency — humans focus on high-value interactions only</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1A1A2E" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    </div>
+                    <div class="metric-value">92%</div>
+                    <div class="metric-label">Customer satisfaction in pilot testing with AI assistant</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SLIDE 11: INTERACTION MOCKUP ===== -->
+    <div id="demo" class="step slide slide-demo" data-x="4400" data-y="4400" data-z="-800" data-rotate="10" data-rotate-x="5">
+        <div class="slide-content">
+            <div class="section-label">Interface Demo</div>
+            <h2>Customer <span class="highlight-blue">Interaction</span></h2>
+            <div class="demo-layout">
+                <div class="chat-mockup">
+                    <div class="chat-header">
+                        <div class="status-dot green"></div>
+                        <span>RetailBot Assistant</span>
+                        <div class="chat-lang">EN</div>
+                    </div>
+                    <div class="chat-body">
+                        <div class="chat-msg bot">
+                            <div class="msg-avatar bot-avatar">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="4"/></svg>
+                            </div>
+                            <div class="msg-bubble bot-bubble">Welcome! I'm RetailBot. How can I help you today? 😊</div>
+                        </div>
+                        <div class="chat-msg user">
+                            <div class="msg-bubble user-bubble">I'm looking for wireless noise-cancelling headphones under $200</div>
+                        </div>
+                        <div class="chat-msg bot">
+                            <div class="msg-avatar bot-avatar">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="4"/></svg>
+                            </div>
+                            <div class="msg-bubble bot-bubble">
+                                Great choice! I found <strong>3 options</strong> in your budget:<br><br>
+                                🎧 <strong>Sony WH-1000XM4</strong> — $178 — Aisle 12<br>
+                                🎧 <strong>JBL Tune 770NC</strong> — $99 — Aisle 12<br>
+                                🎧 <strong>Anker Soundcore Q45</strong> — $149 — Aisle 13<br><br>
+                                Want me to compare features, or shall I guide you to the display?
+                            </div>
+                        </div>
+                        <div class="chat-msg user">
+                            <div class="msg-bubble user-bubble">Compare the Sony and Anker please</div>
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <div class="input-field">Type or tap the mic to speak...</div>
+                        <div class="input-mic">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2E5EFF" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
+                        </div>
+                        <div class="input-keyboard">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M8 12h.01M12 12h.01M16 12h.01M6 16h12"/></svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="demo-callouts">
+                    <div class="callout">
+                        <div class="callout-line"></div>
+                        <div class="callout-text">Real-time product search with inventory &amp; location data</div>
+                    </div>
+                    <div class="callout">
+                        <div class="callout-line"></div>
+                        <div class="callout-text">Natural conversational flow — no menus or button trees</div>
+                    </div>
+                    <div class="callout">
+                        <div class="callout-line"></div>
+                        <div class="callout-text">Voice + Text input with language selection</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SLIDE 12: CTA / CLOSING ===== -->
+    <div id="closing" class="step slide slide-closing" data-x="2200" data-y="6600" data-z="-1500" data-rotate-y="0" data-rotate-x="0" data-scale="1">
+        <div class="slide-content centered">
+            <div class="closing-robot">
+                <svg width="100" height="100" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="25" y="35" width="70" height="55" rx="12" fill="#2E5EFF"/>
+                    <rect x="35" y="10" width="50" height="30" rx="10" fill="#00D9B1"/>
+                    <circle cx="48" cy="25" r="5" fill="white"/>
+                    <circle cx="72" cy="25" r="5" fill="white"/>
+                    <path d="M48 33 Q60 40 72 33" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                    <rect x="15" y="50" width="12" height="25" rx="6" fill="#2E5EFF"/>
+                    <rect x="93" y="50" width="12" height="25" rx="6" fill="#2E5EFF"/>
+                    <rect x="40" y="90" width="15" height="20" rx="5" fill="#1A1A2E"/>
+                    <rect x="65" y="90" width="15" height="20" rx="5" fill="#1A1A2E"/>
+                    <circle cx="60" cy="62" r="8" fill="#FF6B35"/>
+                </svg>
+            </div>
+            <h1 class="closing-title">Let's Build the Future of <span class="highlight-teal">Retail</span></h1>
+            <p class="closing-sub">RetailBot AI — where artificial intelligence meets genuine human connection.</p>
+            <div class="closing-cta">
+                <div class="cta-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2E5EFF" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>Let's talk — find us at the demo booth</span>
+                </div>
+                <div class="cta-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00D9B1" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                    <span>github.com/retailbot-ai</span>
+                </div>
+            </div>
+            <div class="closing-team">
+                <p class="team-label">Built with ❤️ at Hackathon 2026</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== OVERVIEW ===== -->
+    <div id="overview" class="step" data-x="3300" data-y="3300" data-z="0" data-scale="8"></div>
+
+</div>
+
+<!-- impress.js -->
+<script src="https://cdn.jsdelivr.net/gh/impress/impress.js@2.0.0/js/impress.min.js"></script>
+<script>
+    impress().init();
+
+    // Add keyboard navigation hint auto-hide
+    document.addEventListener('impress:stepenter', function() {
+        var hint = document.querySelector('.nav-hint');
+        if (hint) {
+            hint.style.opacity = '0';
+            setTimeout(function() { hint.style.display = 'none'; }, 1000);
+        }
+    });
+</script>
+</body>
+</html>
